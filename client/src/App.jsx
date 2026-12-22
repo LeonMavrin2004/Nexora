@@ -3,10 +3,13 @@ import Footer from "./components/Footer";
 import { useState } from "react";
 import PostList from "./components/PostList";
 import { initialPosts } from "./data/posts";
+import { sortPosts } from "./utils/sortPosts";
 
+// App: the main component that stores the posts and builds the page
 function App()
 {
   const [posts] = useState(initialPosts);
+  const sortedPosts = sortPosts(posts);
 
   return (
     <>
@@ -17,7 +20,7 @@ function App()
         </section>
         <section>
           <h2>פוסטים</h2>
-          <PostList posts={posts} />
+          <PostList posts={sortedPosts} />
         </section>
         <section>
           <h2>פוסט חדש</h2>
