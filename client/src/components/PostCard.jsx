@@ -1,5 +1,6 @@
 import styles from "./PostCard.module.css";
 
+// PostCard: shows the details of one post
 function PostCard({ post }) {
   return (
     <article className={styles.card}>

@@ -1,5 +1,6 @@
 import styles from "./Footer.module.css";
 
+// Footer: shows the developer's name and the year
 function Footer()
 {
   return (
